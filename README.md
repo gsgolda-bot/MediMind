@@ -17,8 +17,8 @@ IoT-based smart medicine dispenser that sends timed reminders and improves medic
 3. Upload to the NodeMCU
 
 # Screenshots
-![Device](images/device.jpg)
-![Dashboard](images/blynk-dashboard.png)
+![Device](images/Device.jpg)
+![Dashboard](images/Alerts.png)
 
 # Author
 Golda Stephe G S · ECE, St. Joseph's Institute of Technology
